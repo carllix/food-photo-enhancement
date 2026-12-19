@@ -1,0 +1,13 @@
+condition,method,psnr,ssim,delta_e
+dark_1,none,16.9301,0.9074,11.4504
+dark_1,gamma,20.8462,0.8853,7.8967
+dark_1,light_scaling,31.6362,0.9828,2.6889
+dark_2,none,12.0666,0.6883,21.0814
+dark_2,gamma,18.5907,0.813,10.1841
+dark_2,light_scaling,30.7092,0.9672,2.8965
+bright_1,none,19.2859,0.9289,8.6047
+bright_1,gamma,20.0521,0.8824,8.3887
+bright_1,light_scaling,24.0779,0.9423,5.6896
+bright_2,none,13.8749,0.793,16.0495
+bright_2,gamma,15.7013,0.7771,12.8199
+bright_2,light_scaling,19.8321,0.8569,9.0078
